@@ -68,4 +68,23 @@ void oledkit_render_info_user(void) {
     keyball_oled_render_ballinfo();
     keyball_oled_render_layerinfo();
 }
+
+// combo setting
+#ifdef COMBO_ENABLE
+
+// ESC
+const uint16_t PROGMEM KC_ESC[] = {KC_Q, KC_W, COMBO_END};
+// BACKSPACE
+const uint16_t PROGMEM KC_BSPC[] = {KC_I, KC_O, COMBO_END};
+// LEFT_CLICK
+const uint16_t PROGMEM MS_LEFT[] = {KC_J, KC_K, COMBO_END};
+// RIGHT_CLICK
+const uint16_t PROGMEM MS_RGHT[] = {KC_K, KC_L, COMBO_END};
+
+combo_t key_combos[] = {
+    COMBO(my_esc, KC_ESC),
+    COMBO(my_up, KC_UP),
+};
+#endif
+
 #endif
