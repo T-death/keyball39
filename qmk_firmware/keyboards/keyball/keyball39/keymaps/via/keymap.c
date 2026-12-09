@@ -73,13 +73,13 @@ void oledkit_render_info_user(void) {
 #ifdef COMBO_ENABLE
 
 // ESC
-const uint16_t PROGMEM KC_ESC[] = {KC_Q, KC_W, COMBO_END};
+const uint16_t PROGMEM COMBA_ESC = {KC_Q, KC_W, COMBO_END};
 // BACKSPACE
-const uint16_t PROGMEM KC_BSPC[] = {KC_I, KC_O, COMBO_END};
+const uint16_t PROGMEM COMBO_BSPC = {KC_I, KC_O, COMBO_END};
 // LEFT_CLICK
-const uint16_t PROGMEM MS_LEFT[] = {KC_J, KC_K, COMBO_END};
+const uint16_t PROGMEM COMBO_LEFTCLICK = {KC_J, KC_K, COMBO_END};
 // RIGHT_CLICK
-const uint16_t PROGMEM MS_RGHT[] = {KC_K, KC_L, COMBO_END};
+const uint16_t PROGMEM COMBO_RIGHTCLICK = {KC_K, KC_L, COMBO_END};
 
 combo_t key_combos[] = {
     COMBO(my_esc, KC_ESC),
